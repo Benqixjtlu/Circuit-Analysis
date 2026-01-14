@@ -1,0 +1,453 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=dataset_ls/bd83740hfp-m-e_Page1.png",
+      "text": ""
+    },
+    "predictions": [
+      {
+        "model_version": "pdf_extractor_batch_v1",
+        "score": 1.0,
+        "result": [
+          {
+            "id": "1990541b",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 24.21070171354022,
+              "y": 11.729158057682977,
+              "width": 1.697595368709664,
+              "height": 2.9568327041514615,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "D1"
+            }
+          },
+          {
+            "id": "62ab9090",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 47.329390838567235,
+              "y": 11.729158057682977,
+              "width": 4.035917117527026,
+              "height": 2.9568327041514615,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "RVIN_F"
+            }
+          },
+          {
+            "id": "433c6db8",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.67996759400957,
+              "y": 16.030555607865395,
+              "width": 3.7859363545116946,
+              "height": 2.95683270415146,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "VIN_F"
+            }
+          },
+          {
+            "id": "303c8d0f",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.6186732379188,
+              "y": 16.030555607865395,
+              "width": 3.2231173241437907,
+              "height": 2.95683270415146,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "IOUT"
+            }
+          },
+          {
+            "id": "c07b95fa",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 14.182631587386135,
+              "y": 20.325903372463998,
+              "width": 5.061985483337813,
+              "height": 2.95683270415146,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "PWM_in"
+            }
+          },
+          {
+            "id": "29454541",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 30.904577699027335,
+              "y": 24.63032581543842,
+              "width": 2.2135328962388767,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "ZD1"
+            }
+          },
+          {
+            "id": "dcd17c98",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 39.881615393392,
+              "y": 24.63032581543842,
+              "width": 2.7770496726298535,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CVIN"
+            }
+          },
+          {
+            "id": "10886263",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.67996759400957,
+              "y": 24.63032581543842,
+              "width": 2.2527670414943053,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "VIN"
+            }
+          },
+          {
+            "id": "87a0ad28",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 85.56497144264321,
+              "y": 24.63032581543842,
+              "width": 3.5585228507883917,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CIOUT"
+            }
+          },
+          {
+            "id": "282dadc5",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 24.21070171354022,
+              "y": 28.925673580036975,
+              "width": 1.697595368709664,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "D2"
+            }
+          },
+          {
+            "id": "7d8b18d4",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 24.21070171354022,
+              "y": 37.522418894818,
+              "width": 1.697595368709664,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "D3"
+            }
+          },
+          {
+            "id": "a9ec12f7",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.67996759400957,
+              "y": 41.82684133779247,
+              "width": 2.711721266167126,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CRT"
+            }
+          },
+          {
+            "id": "339a48f1",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 60.046413752879424,
+              "y": 40.70208788872197,
+              "width": 13.825859098154684,
+              "height": 4.32559669251822,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "BD83740HFP-M"
+            }
+          },
+          {
+            "id": "f14efedd",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 15.135066847846227,
+              "y": 46.12218910239098,
+              "width": 3.7171737247304257,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "DC_in"
+            }
+          },
+          {
+            "id": "d41aeded",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 60.258364134784635,
+              "y": 45.79903224319274,
+              "width": 13.40678688599401,
+              "height": 4.325596692518273,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "BD83740EFJ-M"
+            }
+          },
+          {
+            "id": "b9c969b3",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 11.328679451289178,
+              "y": 50.42358665257349,
+              "width": 1.659373004821646,
+              "height": 2.956832704151463,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "+B"
+            }
+          },
+          {
+            "id": "9dd79872",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 37.53138077884823,
+              "y": 50.42358665257345,
+              "width": 3.1582652157987696,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CCRT"
+            }
+          },
+          {
+            "id": "f9351c3e",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 43.2419679672688,
+              "y": 50.42358665257345,
+              "width": 3.160894520651917,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "RCRT"
+            }
+          },
+          {
+            "id": "d826ddc2",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.67996759400957,
+              "y": 59.02214690302967,
+              "width": 3.157547002478551,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "DISC"
+            }
+          },
+          {
+            "id": "aeacd642",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.72135180707119,
+              "y": 63.544361627026056,
+              "width": 2.1531101182554533,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "FIN"
+            }
+          },
+          {
+            "id": "2ac5f9fc",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 25.39386776949205,
+              "y": 67.62040466420667,
+              "width": 3.9215146854878027,
+              "height": 2.956832704151457,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "RPBUS"
+            }
+          },
+          {
+            "id": "cf606b29",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.67996759400957,
+              "y": 76.21866242538367,
+              "width": 3.5902678533840646,
+              "height": 2.9568327041514695,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "PBUS"
+            }
+          },
+          {
+            "id": "dfcb0c4a",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.84403820095724,
+              "y": 76.21866242538367,
+              "width": 2.956929748346921,
+              "height": 2.9568327041514695,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "GND"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

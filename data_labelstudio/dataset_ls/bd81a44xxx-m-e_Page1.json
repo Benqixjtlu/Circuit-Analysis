@@ -1,0 +1,14 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=bd81a44xxx-m-e_Page1.png"
+    },
+    "predictions": [
+      {
+        "model_version": "pdf_extractor_batch_v1",
+        "score": 1.0,
+        "result": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=dataset_ls/bm520q15f-e_Page1.png",
+      "text": ""
+    },
+    "predictions": [
+      {
+        "model_version": "pdf_extractor_batch_v1",
+        "score": 1.0,
+        "result": [
+          {
+            "id": "442740cc",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 52.888879482657245,
+              "y": 49.573352273792764,
+              "width": 1.8865373309817839,
+              "height": 8.40694578059076,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "NIARD"
+            }
+          },
+          {
+            "id": "a9ff9185",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 53.19827160493826,
+              "y": 63.12814756211906,
+              "width": 1.8865373309817839,
+              "height": 11.449735700890821,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "ECRUOS"
+            }
+          },
+          {
+            "id": "a32a0a2c",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 57.848586125808346,
+              "y": 50.62950731364274,
+              "width": 1.8865373309817839,
+              "height": 3.870554453820938,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CN"
+            }
+          },
+          {
+            "id": "e851646b",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 57.848586125808346,
+              "y": 67.40231275199247,
+              "width": 1.8865373309817839,
+              "height": 5.734535173464621,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CTN"
+            }
+          },
+          {
+            "id": "978c3ccb",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 62.78754085831862,
+              "y": 50.77149612048757,
+              "width": 1.886537330981794,
+              "height": 3.87055445382093,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CN"
+            }
+          },
+          {
+            "id": "eda65e70",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 62.853569664903006,
+              "y": 67.0645606540084,
+              "width": 1.8865373309817839,
+              "height": 5.966550925925975,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "DNG"
+            }
+          },
+          {
+            "id": "cf930756",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 67.79252439741329,
+              "y": 50.84218842006566,
+              "width": 1.8865373309817839,
+              "height": 5.839063103609907,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CCV"
+            }
+          },
+          {
+            "id": "e417a7d8",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 67.79252439741327,
+              "y": 70.12396628574781,
+              "width": 1.8865373309817839,
+              "height": 3.4690584446788355,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "TZ"
+            }
+          },
+          {
+            "id": "40413749",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 2.5940623162845395,
+              "y": 48.68056141584626,
+              "width": 2.093788910934744,
+              "height": 5.254629629629627,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "A"
+            }
+          },
+          {
+            "id": "8ec68b32",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.9755180408583162,
+              "y": 52.68984382325365,
+              "width": 3.307723398001172,
+              "height": 5.254629629629635,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "～"
+            }
+          },
+          {
+            "id": "563585f4",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 52.92475014697238,
+              "y": 58.21536568213786,
+              "width": 18.901455026455032,
+              "height": 5.274261603375527,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "BM520Q15F"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

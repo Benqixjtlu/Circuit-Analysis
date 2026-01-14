@@ -1,0 +1,586 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=dataset_ls/bd60a00nux-e_Page1.png",
+      "text": ""
+    },
+    "predictions": [
+      {
+        "model_version": "pdf_extractor_batch_v1",
+        "score": 1.0,
+        "result": [
+          {
+            "id": "bcb5c261",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 27.22321082879613,
+              "y": 4.173490566088244,
+              "width": 1.789522933419208,
+              "height": 2.842902438136515,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "L1"
+            }
+          },
+          {
+            "id": "aa50a1c8",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 3.599505819721719,
+              "y": 8.561354466413269,
+              "width": 2.7417922769849827,
+              "height": 2.842902438136566,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "Coil Power"
+            }
+          },
+          {
+            "id": "db223c1e",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 26.194778769991157,
+              "y": 8.290498670096932,
+              "width": 3.8375096548207934,
+              "height": 3.3631535843154805,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "10µH"
+            }
+          },
+          {
+            "id": "1f486373",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 88.02173460375077,
+              "y": 7.0445620070416455,
+              "width": 1.7895229334192009,
+              "height": 2.842902438136566,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "11 LEDs"
+            }
+          },
+          {
+            "id": "cb947147",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 3.6297538415003037,
+              "y": 12.082479818525934,
+              "width": 3.2965356972048236,
+              "height": 2.842902438136566,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "2.3V to 20V"
+            }
+          },
+          {
+            "id": "34cf49a2",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 47.12640915910465,
+              "y": 14.249326189056823,
+              "width": 4.478105483258869,
+              "height": 2.8429024381365138,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "COUT"
+            }
+          },
+          {
+            "id": "5887c8d7",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 39.655147779794305,
+              "y": 17.01205531148373,
+              "width": 2.031506680680326,
+              "height": 2.8429024381365138,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "D1"
+            }
+          },
+          {
+            "id": "37522267",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 47.12640915910465,
+              "y": 18.36633429306551,
+              "width": 4.084884545248098,
+              "height": 3.3631535843154827,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "2.2µF"
+            }
+          },
+          {
+            "id": "ecf13780",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 10.314566654567455,
+              "y": 20.641522982122943,
+              "width": 3.5282411134531455,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "Ccoil"
+            }
+          },
+          {
+            "id": "2144a44e",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 9.770102262552937,
+              "y": 24.108477174972315,
+              "width": 4.084884313399524,
+              "height": 3.363153584315532,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "4.7µF"
+            }
+          },
+          {
+            "id": "78dae014",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 26.104034022988508,
+              "y": 26.08901733616876,
+              "width": 2.8370381106076255,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "SW"
+            }
+          },
+          {
+            "id": "08e137a0",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 65.42646233514823,
+              "y": 26.08901733616876,
+              "width": 4.883976949968921,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "VOUT"
+            }
+          },
+          {
+            "id": "6134d320",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 4.809426690865093,
+              "y": 36.567843805524866,
+              "width": 1.5991576758493882,
+              "height": 2.8429024381365107,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "IC"
+            }
+          },
+          {
+            "id": "fea30150",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 6.8662926832922135,
+              "y": 36.567843805524866,
+              "width": 4.490789508292733,
+              "height": 2.8429024381365107,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "Power"
+            }
+          },
+          {
+            "id": "d5748ed2",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 21.50633471264368,
+              "y": 38.331699329668226,
+              "width": 2.931243162108757,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "VIN"
+            }
+          },
+          {
+            "id": "403e5613",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 3.3272729019664107,
+              "y": 39.98062683911104,
+              "width": 3.296535602016147,
+              "height": 2.8429024381364676,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "2.7V"
+            }
+          },
+          {
+            "id": "caa03b6f",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 7.4410054960282075,
+              "y": 39.98062683911104,
+              "width": 1.3055543283623665,
+              "height": 2.8429024381364676,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "to"
+            }
+          },
+          {
+            "id": "695b65a6",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 9.558368083658985,
+              "y": 39.98062683911104,
+              "width": 3.296535697204824,
+              "height": 2.8429024381364676,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "5.5V"
+            }
+          },
+          {
+            "id": "9e4b5bda",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 13.641849050211738,
+              "y": 43.12255407638077,
+              "width": 2.7485825774230612,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "CIN"
+            }
+          },
+          {
+            "id": "20e64ecd",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 13.611601018844786,
+              "y": 46.64367942849345,
+              "width": 2.753972172773559,
+              "height": 3.3631535843155285,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "1µF"
+            }
+          },
+          {
+            "id": "83ecaa96",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 82.94006694494858,
+              "y": 49.870156252745126,
+              "width": 2.2599679866980966,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "FB"
+            }
+          },
+          {
+            "id": "7534b30e",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 46.21896850574713,
+              "y": 51.41767811477623,
+              "width": 13.721886047608836,
+              "height": 3.7905185271289055,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "BD60AxxNUX"
+            }
+          },
+          {
+            "id": "207063ec",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 81.79064211736238,
+              "y": 64.87556736867144,
+              "width": 3.8857925762814065,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "ISET"
+            }
+          },
+          {
+            "id": "661b571d",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 25.287337434966727,
+              "y": 81.39777094396939,
+              "width": 3.89918313533184,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "GND"
+            }
+          },
+          {
+            "id": "b0d4ed5c",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 46.97516905021174,
+              "y": 81.39777094396939,
+              "width": 2.447279662754376,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "EN"
+            }
+          },
+          {
+            "id": "9fde94c1",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 52.0870847307925,
+              "y": 80.58520355502033,
+              "width": 4.396548746145877,
+              "height": 3.146152587692308,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "PWM"
+            }
+          },
+          {
+            "id": "070170d9",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 40.50209238959468,
+              "y": 89.70993161332552,
+              "width": 4.965564558893632,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "Enable"
+            }
+          },
+          {
+            "id": "320445a6",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 45.91648887294995,
+              "y": 89.70993161332552,
+              "width": 4.798653398924565,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "control"
+            }
+          },
+          {
+            "id": "117cfe8c",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 53.72047799280565,
+              "y": 89.70993161332552,
+              "width": 3.983360627889696,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "PWM"
+            }
+          },
+          {
+            "id": "e8421bf0",
+            "from_name": "texts",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 58.10644173378382,
+              "y": 89.70993161332552,
+              "width": 4.798653319600678,
+              "height": 2.842902438136517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Uncategorized_Text"
+              ]
+            },
+            "meta": {
+              "text": "control"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
